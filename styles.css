@@ -22,3 +22,23 @@ footer{text-align:center;padding:50px 20px;border-top:1px solid var(--line);back
 .floating-whatsapp{position:fixed;bottom:22px;right:22px;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:var(--green);color:#082b15;text-decoration:none;font-size:28px;box-shadow:0 8px 24px #0008;z-index:20}
 @media(max-width:900px){.site-header{padding:0 5%}.menu-toggle{display:block}.nav{display:none;position:absolute;top:81px;left:0;right:0;background:#141510;padding:20px 7%;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}.nav.open{display:flex}.hero{padding:65px 7%;grid-template-columns:1fr}.hero-art{max-width:540px}.service-grid{grid-template-columns:repeat(2,1fr)}.gallery-grid{grid-template-columns:1fr 1fr}.order-section{grid-template-columns:1fr;gap:30px}}
 @media(max-width:600px){.hero{padding:52px 6%;gap:35px}.hero h1{font-size:48px}.hero-actions{align-items:flex-start;flex-direction:column;gap:15px}.hero-art img{height:310px}.section{padding:62px 6%}.section-heading{align-items:flex-start;flex-direction:column;gap:8px}.service-grid,.steps,.gallery-grid{grid-template-columns:1fr}.service-card{min-height:0}.image-pair img{height:220px}.order-form{padding:20px}.order-section{padding-top:58px}.floating-whatsapp{width:52px;height:52px;right:16px;bottom:16px}}
+
+
+.pricing{background:#10110f}.pricing-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.price-card{padding:25px 20px;background:var(--panel);border:1px solid var(--line);display:flex;flex-direction:column;min-height:260px}
+.featured-price{border-color:var(--gold);background:linear-gradient(150deg,#292419,#191a16)}
+.price-label{font-size:9px;letter-spacing:.18em;color:var(--gold);font-weight:700}
+.price-card h3{font:600 23px/1.1 "Cormorant Garamond",Georgia,serif;margin:5px 0}
+.price{font:600 27px "DM Sans";color:var(--gold2);margin:12px 0}.price small{font-size:10px;color:var(--muted);font-weight:400}
+.price-card>p:not(.price-label):not(.price){font-size:12px;color:var(--muted);flex:1}
+.price-link{color:var(--gold2);font-size:12px;text-decoration:none;border-top:1px solid var(--line);padding-top:12px}
+.offer-strip{margin-top:24px;padding:18px 20px;border:1px solid var(--gold);display:flex;align-items:center;gap:18px;justify-content:space-between;background:#211e16}
+.offer-tag{font-size:9px;letter-spacing:.15em;color:#171610;background:var(--gold2);padding:6px 9px;font-weight:700;white-space:nowrap}
+.offer-strip b{color:var(--gold2)}.offer-strip p{margin:3px 0 0;color:var(--muted);font-size:11px}.offer-strip>a{font-size:12px;color:var(--gold2);white-space:nowrap}
+.payment-reviews{display:grid;grid-template-columns:1fr 1fr;gap:24px;background:#151611}
+.payment-panel,.reviews-panel{padding:30px;background:var(--panel);border:1px solid var(--line)}
+.payment-panel h2,.reviews-panel h2{font-size:38px;margin:8px 0 16px}
+.payment-panel ol{padding-left:20px;color:#d6d0c3;font-size:13px}.payment-panel li{padding:5px 0}
+.payment-small,.reviews-panel>p:not(.eyebrow){color:var(--muted);font-size:12px}
+@media(max-width:900px){.pricing-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.pricing-grid,.payment-reviews{grid-template-columns:1fr}.offer-strip{align-items:flex-start;flex-direction:column;gap:10px}.price-card{min-height:220px}}
