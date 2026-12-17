@@ -20,7 +20,7 @@
     </a>
     <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false">☰</button>
     <nav class="nav" aria-label="Main navigation">
-      <a href="#services">Services</a><a href="#how">How it works</a><a href="#gallery">Gallery</a><a href="#faq">FAQ</a>
+      <a href="#services">Services</a><a href="#pricing">Pricing</a><a href="#how">How it works</a><a href="#gallery">Gallery</a><a href="#reviews">Reviews</a><a href="#faq">FAQ</a>
       <a class="nav-cta" href="#order">Restore a Photo ↗</a>
     </nav>
   </header>
@@ -64,6 +64,19 @@
       <p class="price-note">Every photo is different. Send us your image for a quote — we’ll confirm the price and estimated delivery time before starting.</p>
     </section>
 
+
+    <section class="section pricing" id="pricing">
+      <div class="section-heading"><div><p class="eyebrow">CLEAR STARTING PRICES</p><h2>Simple, honest pricing</h2><p class="sinhala">ඔබගේ ඡායාරූපයට ගැළපෙන සේවාව තෝරන්න.</p></div></div>
+      <div class="pricing-grid">
+        <article class="price-card"><p class="price-label">QUICK IMPROVEMENT</p><h3>Photo Enhancement</h3><p class="price">Rs. 500 <small>/ starting</small></p><p>Improve clarity, brightness and overall appearance.</p><a href="#order" class="price-link" data-service="Photo Enhancement">Choose service ↗</a></article>
+        <article class="price-card"><p class="price-label">POPULAR CHOICE</p><h3>Basic Restoration</h3><p class="price">Rs. 1,000 <small>/ starting</small></p><p>Repair common fading, marks and minor photo damage.</p><a href="#order" class="price-link" data-service="Old Photo Restoration">Choose service ↗</a></article>
+        <article class="price-card"><p class="price-label">ADD NATURAL COLOUR</p><h3>Colourisation</h3><p class="price">Rs. 1,500 <small>/ starting</small></p><p>Add natural-looking colour to black-and-white photos.</p><a href="#order" class="price-link" data-service="Black & White Colourisation">Choose service ↗</a></article>
+        <article class="price-card featured-price"><p class="price-label">DETAILED REPAIR</p><h3>Advanced Restoration</h3><p class="price">Rs. 2,500 <small>/ starting</small></p><p>For more complex damage and detailed restoration work.</p><a href="#order" class="price-link" data-service="Advanced Restoration">Choose service ↗</a></article>
+      </div>
+      <p class="price-note">Prices are starting prices in LKR. Final price depends on the photo’s condition and requested work. We’ll confirm your quote before starting.</p>
+      <div class="offer-strip"><span class="offer-tag">LAUNCH OFFER</span><div><b>Special offer for our first 10 customers</b><p>Ask us on WhatsApp about our introductory offer before confirming your order.</p></div><a href="#order">Ask about offer ↗</a></div>
+    </section>
+
     <section class="process section" id="how">
       <div class="section-heading"><div><p class="eyebrow">SIMPLE & PERSONAL</p><h2>How it works</h2><p class="sinhala">පහසු පියවර තුනකින් ඔබගේ ඇණවුම ලබාදෙන්න.</p></div></div>
       <div class="steps">
@@ -96,7 +109,7 @@
         <label>Your name / ඔබගේ නම<input name="name" required autocomplete="name" placeholder="Your name"></label>
         <label>Your WhatsApp number<input name="phone" required type="tel" autocomplete="tel" placeholder="+94 ..."></label>
         <label>Service / අවශ්‍ය සේවාව
-          <select name="service" required><option value="">Select a service</option><option>Old Photo Restoration</option><option>Black & White Colourisation</option><option>Photo Enhancement</option><option>Print-ready Memories</option><option>Not sure — please advise</option></select>
+          <select name="service" required><option value="">Select a service</option><option>Old Photo Restoration</option><option>Black & White Colourisation</option><option>Photo Enhancement</option><option>Advanced Restoration</option><option>Print-ready Memories</option><option>Not sure — please advise</option></select>
         </label>
         <label>How many photos?<input name="quantity" type="number" min="1" max="100" placeholder="e.g. 2"></label>
         <label>Tell us about your photo<textarea name="details" rows="4" placeholder="Describe the damage or what you would like us to do."></textarea></label>
@@ -104,6 +117,18 @@
         <button class="button gold submit" type="submit">Continue to WhatsApp <span>↗</span></button>
         <p class="form-status" id="form-status" aria-live="polite">No payment is taken on this website. We’ll confirm your quote with you first.</p>
       </form>
+    </section>
+
+
+    <section class="section payment-reviews">
+      <div class="payment-panel"><p class="eyebrow">SAFE & SIMPLE ORDERING</p><h2>How payment works</h2>
+        <ol><li>Send your photo and service request through WhatsApp.</li><li>We review it and confirm the final price and delivery time.</li><li>We send payment instructions directly to you.</li><li>After payment is confirmed, we begin your restoration.</li></ol>
+        <p class="payment-small">No bank details or payment are collected on this website. Only use payment details confirmed directly by Old Memories Studio.</p>
+      </div>
+      <div class="reviews-panel" id="reviews"><p class="eyebrow">YOUR EXPERIENCE MATTERS</p><h2>Customer feedback</h2>
+        <p>We look forward to hearing from our first customers. After your order is completed, share your honest feedback with us.</p>
+        <a class="button outline" href="https://wa.me/94712172474?text=Hello%20Old%20Memories%20Studio%2C%20I%20would%20like%20to%20share%20feedback%20about%20my%20order." target="_blank" rel="noopener">Share your feedback ↗</a>
+      </div>
     </section>
 
     <section class="faq section" id="faq">
