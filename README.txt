@@ -1,33 +1,13 @@
-OLD MEMORIES STUDIO — WEBSITE STARTER
+OLD MEMORIES STUDIO — PHOTO SHARE UPDATE
 
-Included:
-- index.html: website content
-- styles.css: responsive premium dark-and-gold design
-- script.js: mobile menu, WhatsApp buttons and order form handoff
+Replace ONLY the existing script.js file in your GitHub repository with the script.js in this folder.
+Keep index.html and styles.css unchanged.
 
-IMPORTANT SETUP BEFORE PUBLISHING
-1. Open script.js.
-2. Replace 94XXXXXXXXX with your WhatsApp number in international format.
-   Sri Lanka example format: 947XXXXXXXX (do not include +, spaces or the first 0).
-3. Replace the sample gallery panels with your own before/after images.
-   Only publish customer photos when you have permission.
-4. Add your real service prices, turnaround times and business contact details.
-5. Test the order form and WhatsApp links on a phone.
+What changes:
+- On supported mobile browsers, selecting a photo and submitting the order opens the phone's share menu with the actual photo and order details.
+- Customer selects WhatsApp, chooses/sends the chat to Old Memories Studio, and presses Send.
+- If the browser cannot share files, it opens WhatsApp with the order text and downloads the selected photo so the customer can attach it manually.
 
-HOW ORDERS WORK
-The website order form collects the customer's details in the browser and prepares a WhatsApp message.
-The customer reviews and sends that message. The selected photo is NOT automatically uploaded;
-the customer must attach it in the WhatsApp chat.
-
-This is a front-end starter website. It does not yet include:
-- A database or admin dashboard
-- Automatic email notifications
-- Online card/bank payment checkout
-- Secure server-side photo storage
-- Automatic order tracking
-
-For real online payments and automatic photo uploads, connect a secure backend and a supported payment provider before launch. Do not collect card details directly in this static website.
-
-PREVIEW
-Open index.html in a modern browser.
-For a public website, upload the folder to a static hosting provider or connect it to your own domain.
+Important:
+- The customer must still choose WhatsApp and press Send. A website cannot silently send a photo from a customer's phone to WhatsApp.
+- Test on the customer's mobile phone after publishing. File sharing support depends on the browser and device.
