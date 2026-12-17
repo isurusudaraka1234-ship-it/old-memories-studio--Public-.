@@ -1,5 +1,5 @@
-// Old Memories Studio — WhatsApp order flow with photo sharing
-const WHATSAPP_NUMBER = "94712172474"; // Sri Lanka format: country code, no + or leading 0
+// Old Memories Studio — direct WhatsApp chat order flow (no share menu)
+const WHATSAPP_NUMBER = "94712172474"; // Country code + number, without + or leading 0
 const waUrl = (message) => `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
 const directMessage = "Hello Old Memories Studio! I'd like to restore an old photograph. Please let me know how to get started.";
 
@@ -35,7 +35,7 @@ document.querySelectorAll(".price-link").forEach(link => {
 
 const orderForm = document.getElementById("order-form");
 if (orderForm) {
-  orderForm.addEventListener("submit", async (event) => {
+  orderForm.addEventListener("submit", (event) => {
     event.preventDefault();
     if (!orderForm.reportValidity()) return;
 
@@ -49,39 +49,15 @@ if (orderForm) {
       `Service: ${data.get("service") || "Not selected"}`,
       `Number of photos: ${data.get("quantity") || (photo ? "1" : "Not specified")}`,
       `Details: ${data.get("details") || "No extra details"}`,
-      photo ? `Attached photo: ${photo.name}` : "No photo selected. I will send the photo separately.",
+      photo ? `Photo selected: ${photo.name} (please attach the downloaded photo in this chat)` : "No photo selected.",
       "",
       "Please review my photo and confirm the price and estimated delivery time. Thank you!"
     ].join("\n");
 
     const status = document.getElementById("form-status");
 
-    // File sharing works on supported mobile browsers (including many Android phones).
-    // The customer chooses WhatsApp from the native share sheet and presses Send.
-    if (photo && navigator.share && navigator.canShare) {
-      try {
-        const shareData = { title: "Old Memories Studio Order", text: message, files: [photo] };
-        if (navigator.canShare({ files: [photo] })) {
-          if (status) status.textContent = "Share menu eka open wenawa. WhatsApp thorala photo ekai order details tikai Send karanna.";
-          await navigator.share(shareData);
-          if (status) status.textContent = "Share menu eka close una. WhatsApp eken order eka send kala nam thank you!";
-          return;
-        }
-      } catch (error) {
-        // If the customer cancels the share sheet, do not send a second message automatically.
-        if (error && error.name === "AbortError") {
-          if (status) status.textContent = "Sharing cancelled. Order eka yawanna aye Prepare My Order click karanna.";
-          return;
-        }
-      }
-    }
-
-    // Fallback: open WhatsApp with order text and download the image for manual attachment.
-    if (status) status.textContent = photo
-      ? "WhatsApp open wenawa. Photo eka download wenawa. WhatsApp chat eke attachment icon eken Downloads folder eken photo eka attach karala Send karanna."
-      : "WhatsApp open wenawa. Photo ekak attach karala Send karanna.";
-
-    window.open(waUrl(message), "_blank", "noopener,noreferrer");
+    // Directly navigate to the studio's WhatsApp chat. No native share sheet is used.
+    // WhatsApp's wa.me link cannot attach a local file automatically, so download it for manual attachment.
     if (photo) {
       const objectUrl = URL.createObjectURL(photo);
       const downloadLink = document.createElement("a");
@@ -90,7 +66,16 @@ if (orderForm) {
       document.body.appendChild(downloadLink);
       downloadLink.click();
       downloadLink.remove();
-      setTimeout(() => URL.revokeObjectURL(objectUrl), 60000);
+      window.setTimeout(() => URL.revokeObjectURL(objectUrl), 60000);
     }
+
+    if (status) {
+      status.textContent = photo
+        ? "WhatsApp chat eka open wenawa. Download una photo eka chat eke attach karala message eka Send karanna."
+        : "WhatsApp chat eka open wenawa. Message eka Send karanna.";
+    }
+
+    // Same-tab navigation avoids popup blockers and opens the exact phone number without saving it.
+    window.location.href = waUrl(message);
   });
 }
