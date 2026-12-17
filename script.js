@@ -37,8 +37,8 @@ document.getElementById("order-form").addEventListener("submit", (event) => {
   ].join("\\n");
   document.getElementById("form-status").textContent =
     "Your order details are ready. WhatsApp will open so you can review and send the request. Please attach your photo in that chat.";
-  if (WHATSAPP_NUMBER === "94XXXXXXXXX") {
-    alert("Setup needed: open script.js and replace 94XXXXXXXXX with your WhatsApp number before accepting orders.");
+  if (WHATSAPP_NUMBER === "94712172474") {
+    alert("Setup needed: open script.js and replace 94712172474 with your WhatsApp number before accepting orders.");
     return;
   }
   window.open(waUrl(message), "_blank", "noopener");
