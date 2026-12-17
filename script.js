@@ -26,6 +26,13 @@ if (menuButton && nav) {
   }));
 }
 
+
+document.querySelectorAll(".price-link").forEach(link => {
+  link.addEventListener("click", () => {
+    const select = document.querySelector('#order-form select[name="service"]');
+    if (select) select.value = link.dataset.service;
+  });
+});
 const orderForm = document.getElementById("order-form");
 if (orderForm) {
   orderForm.addEventListener("submit", (event) => {
