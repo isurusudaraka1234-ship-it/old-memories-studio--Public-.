@@ -42,3 +42,42 @@ footer{text-align:center;padding:50px 20px;border-top:1px solid var(--line);back
 .payment-small,.reviews-panel>p:not(.eyebrow){color:var(--muted);font-size:12px}
 @media(max-width:900px){.pricing-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:600px){.pricing-grid,.payment-reviews{grid-template-columns:1fr}.offer-strip{align-items:flex-start;flex-direction:column;gap:10px}.price-card{min-height:220px}}
+
+/* MEMORIAL SPECIAL SERVICE */
+.memorial-promo {
+  background: #11120f;
+  padding: 65px 20px;
+  text-align: center;
+}
+
+.memorial-promo-inner {
+  max-width: 850px;
+  margin: auto;
+}
+
+.memorial-promo h2 {
+  color: #e8c66e;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(30px, 5vw, 46px);
+  margin: 15px 0;
+}
+
+.memorial-promo p:not(.eyebrow) {
+  color: #e8e1d2;
+  line-height: 1.8;
+}
+
+.memorial-promo img {
+  display: block;
+  width: 100%;
+  max-width: 600px;
+  height: auto;
+  margin: 30px auto;
+  border-radius: 12px;
+  box-shadow: 0 15px 40px rgba(0,0,0,.45);
+}
+
+.memorial-promo .button {
+  display: inline-flex;
+  margin-top: 12px;
+}
